@@ -1,4 +1,4 @@
-name: PR-pipeline_atomic_1
+name: PR-pipeline_ci
 
 on:
   workflow_call:
@@ -24,13 +24,6 @@ env:
 defaults:
   run:
     shell: bash
-
-permissions:
-  repository: read
-  pr: none
-  issue: none
-  note: none
-  project: none
 
 stages:
   checks_stage:
