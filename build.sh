@@ -2,7 +2,7 @@
 
 # ***********************************************************************
 # Copyright: (c) Huawei Technologies Co., Ltd. 2024. All rights reserved.
-# script for build and package RackAgent
+# script for build and package ubs-atomic
 # ***********************************************************************
 
 ###
@@ -131,7 +131,7 @@ function log_info() {
 }
 
 function echo_failure() {
-    echo -e "UBTurbo project : $FAILURE"
+    echo -e "ubs-atomic project : $FAILURE"
 }
 
 # 解析 help 信息并打印，help 信息放在文件头
