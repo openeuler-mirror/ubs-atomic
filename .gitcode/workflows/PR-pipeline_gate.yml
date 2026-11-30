@@ -38,7 +38,7 @@ concurrency:
 jobs:
   associate_pr_comment:
     name: associate_pr_comment
-    runs-on: [self-hosted, ubse, x86, cpu=4]
+    runs-on: [self-hosted, openeuler, x86, cpu=2]
     steps:
       - name: associate-pr-comment
         uses: associate-pr-comment
@@ -46,7 +46,7 @@ jobs:
   mark_running:
     name: Mark running
     needs: [associate_pr_comment]
-    runs-on: [self-hosted, ubse, x86, cpu=4]
+    runs-on: [self-hosted, openeuler, x86, cpu=2]
 
     steps:
       - name: Mark PR as running
@@ -60,7 +60,7 @@ jobs:
   issue_check:
     name: Issue check
     needs: [mark_running]
-    runs-on: [self-hosted, ubse, x86, cpu=4]
+    runs-on: [self-hosted, openeuler, x86, cpu=2]
     timeout-minutes: 10
     permissions: {}
 
@@ -129,7 +129,7 @@ jobs:
   check_sca:
     name: SCA_atomic
     needs: [mark_running]
-    runs-on: [self-hosted, ubse, x86, cpu=4]
+    runs-on: [self-hosted, openeuler, x86, cpu=2]
     timeout-minutes: 30
     permissions:
       repository: read
@@ -144,7 +144,7 @@ jobs:
   check_anti_poisoning:
     name: Antipoison_main
     needs: [mark_running]
-    runs-on: [self-hosted, ubse, x86, cpu=4]
+    runs-on: [self-hosted, openeuler, x86, cpu=2]
     timeout-minutes: 15
     permissions:
       repository: read
@@ -182,7 +182,7 @@ jobs:
       - check_anti_poisoning
       - validation
     if: ${{ always() }}
-    runs-on: [self-hosted, ubse, x86, cpu=4]
+    runs-on: [self-hosted, openeuler, x86, cpu=2]
     permissions: {}
 
     steps:
