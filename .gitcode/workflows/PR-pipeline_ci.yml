@@ -94,6 +94,7 @@ stages:
             with:
               name: ci-result-pre-commit
               path: .ci-results/pre-commit
+              overwrite: true
 
       build_x86_64:
         name: Build_x86-64
@@ -125,6 +126,7 @@ stages:
             with:
               name: ci-result-x86-64
               path: .ci-results/x86_64
+              overwrite: true
 
       build_aarch64:
         name: Build_aarch64
@@ -193,6 +195,7 @@ stages:
             with:
               name: ubs-atomic-release-aarch64
               path: dist/release/
+              overwrite: true
 
           - name: Save result
             if: ${{ always() }}
@@ -214,6 +217,7 @@ stages:
             with:
               name: ci-result-aarch64
               path: .ci-results/aarch64
+              overwrite: true
 
       ut:
         name: UT_atomic
@@ -254,3 +258,4 @@ stages:
             with:
               name: ci-result-ut
               path: .ci-results/UT
+              overwrite: true
