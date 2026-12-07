@@ -1,0 +1,28 @@
+name: PR-pipeline_other_branches
+
+on:
+  pull_request_target:
+    types:
+      - open
+      - reopen
+      - update
+    branches-ignore:
+      - master
+      - openEuler*
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  mark_success:
+    name: Mark successful
+    runs-on: [self-hosted, openeuler, x86, cpu=2]
+
+    steps:
+      - name: Set successful labels
+        uses: openlibing/pr-label-action@v1.0.0
+        with:
+          add_labels: ci_successful,ci_skipped
+          remove_labels: ci_processing,ci_failed
+          token: ${{ secrets.OPENEULER_BOT_TOKEN }}
