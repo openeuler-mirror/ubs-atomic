@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 
-set(UBS_ATOMIC_VERSION "1.0.0" CACHE STRING "UBS atomic package version")
+set(UBS_ATOMIC_VERSION "1.0.1" CACHE STRING "UBS atomic package version")
 set(UBS_ATOMIC_PACKAGE_RELEASE "1" CACHE STRING "UBS atomic RPM package release")
 project(ubs-atomic VERSION ${UBS_ATOMIC_VERSION} LANGUAGES C CXX)
 

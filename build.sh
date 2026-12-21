@@ -85,7 +85,7 @@ build_type="Release"
 build_dir="dist"
 std="17" # CXX 语言版本
 generator="Unix Makefiles"
-package_version="1.0.0"
+package_version="1.0.1"
 package_release="1"
 
 enable_coverage="OFF"
@@ -211,7 +211,7 @@ function parse_args() {
                 elif [[ "$deploy_version" =~ ^[0-9]+$ ]]; then
                     package_release="$deploy_version"
                 else
-                    log_info "Error: Invalid deploy version '$deploy_version'. Use 1.0.0-1 or release number like 1."
+                    log_info "Error: Invalid deploy version '$deploy_version'. Use 1.0.1-1 or release number like 1."
                     exit 1
                 fi
                 shift 2
