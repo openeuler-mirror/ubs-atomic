@@ -113,9 +113,11 @@ endif ()
 
 # ------------------------------
 # 安装配置（组件化）
+# 库文件安装权限设为 0644（共享库无需可执行位，与下游 RPM 打包规范一致）
 # ------------------------------
 install(TARGETS ubs_atomic
-        LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR})
+        LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
+        PERMISSIONS OWNER_READ OWNER_WRITE GROUP_READ WORLD_READ)
 install(DIRECTORY ${PROJECT_SOURCE_DIR}/include/
         DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}
         FILES_MATCHING PATTERN "*.h")
