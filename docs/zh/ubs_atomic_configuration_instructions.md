@@ -40,7 +40,7 @@
 
 | 变量 | 默认值 | 说明 |
 | ---- | ---- | ---- |
-| UBS_ATOMIC_VERSION | 1.0.1 | RPM 包版本号 |
+| UBS_ATOMIC_VERSION | 1.0.0 | RPM 包版本号 |
 | UBS_ATOMIC_PACKAGE_RELEASE | 1 | RPM 包 release 号 |
 | BUILD_TESTS | OFF | 是否构建测试目录 |
 | ENABLE_COVERAGE | OFF | 是否生成覆盖率报告（依赖 `lcov` + `genhtml`） |
