@@ -32,9 +32,9 @@ body:
     value: |
       【OS版本】(如openEuler-22.03-LTS, 参考命令"cat /etc/os-release"结果）
 
-      【本软件版本】(如ubs-engine-1.0.0,参考命令"rpm -qi ubs-engine"结果）
+      【本软件版本】(如ubs-atomic-1.0.0,参考命令"rpm -qi ubs-atomic"结果）
 
-      【依赖软件版本】(如ubm-1.0.0,参考命令"rpm -qi ubm"结果）
+      【依赖软件版本】(如libboundscheck-1.1.10,参考命令"rpm -qi libboundscheck"结果）
 
       【组网信息】（和网络、性能相关的问题，应该说明详细的组网和场景信息）
 
