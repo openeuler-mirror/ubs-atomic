@@ -139,7 +139,8 @@ ubs-atomic/
 - `libboundscheck.so`（代码和测试都显式依赖）
 
 > **非 openEuler 系统（如 Ubuntu）获取 libboundscheck**：
-> 1. 从 https://gitee.com/openeuler/libboundscheck 克隆源码
+> 
+> 1. 从 <https://gitee.com/openeuler/libboundscheck> 克隆源码
 > 2. 编译安装：`cd libboundscheck && make && sudo make install`
 > 3. Ubuntu 默认不搜索 `/usr/lib64`，需创建符号链接：
 >    `sudo ln -sf /usr/lib64/libboundscheck.so /usr/lib/aarch64-linux-gnu/libboundscheck.so && sudo ldconfig`
@@ -194,7 +195,7 @@ bash build.sh
 bash build.sh -D
 
 # 指定 Release / RelWithDebInfo / MinSizeRel
-bash build.sh -T Release 
+bash build.sh -T Release
 bash build.sh -T RelWithDebInfo
 
 # 指定并行度
@@ -537,7 +538,7 @@ int main()
 
 这些样例依赖 `ubsmem` SDK，适合在实际共享内存环境中联调。
 
-> **获取 ubsmem**：安装 `ubs-mem` 和 `ubs-mem-shmem` RPM 包后，头文件 `ubs_mem.h` 位于 `/usr/include/`，库 `libubsm_sdk.so` 位于 `/usr/lib64/`。详见上文"[依赖库](#)"章节。
+> **获取 ubsmem**：安装 `ubs-mem` 和 `ubs-mem-shmem` RPM 包后，头文件 `ubs_mem.h` 位于 `/usr/include/`，库 `libubsm_sdk.so` 位于 `/usr/lib64/`。详请参见[依赖库](#依赖库)章节。
 
 ## 测试说明
 
@@ -638,6 +639,7 @@ bash test/run_ut.sh
 ## License
 
 仓库根目录包含 `LICENSE` 文件，使用前请结合实际项目要求确认许可范围。
+
 ## 说明
 
 此开源项目非华为产品，仅提供有限支持。
